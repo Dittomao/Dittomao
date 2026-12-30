@@ -5,19 +5,6 @@
 ## 📌 About Me
 - 💡 <em>Full-stack developer from India building web apps with TypeScript, React/Next.js, Node and modern databases — writing about it at <a href="https://shreyasn.dev">shreyasn.dev</a>.</em>
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dittomao"><img src="https://www.gitskins.com/api/section/stats?username=dittomao&theme=github-dark&mode=dark" alt="dittomao's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=dittomao&theme=nightowl&hide_border=true&cache_seconds=86400" alt="dittomao's GitHub Streak" width="49%" />
-</p>
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=dittomao&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=dittomao&theme=github-dark&mode=dark" alt="dittomao's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
